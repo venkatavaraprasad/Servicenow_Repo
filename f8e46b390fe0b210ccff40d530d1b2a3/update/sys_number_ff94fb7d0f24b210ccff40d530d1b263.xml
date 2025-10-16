@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_1842801_training_delivery">x_1842801_training_delivery</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1</number>
+        <prefix>DLY</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-13 17:50:40</sys_created_on>
+        <sys_id>ff94fb7d0f24b210ccff40d530d1b263</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>DLY</sys_name>
+        <sys_package display_value="Training" source="x_1842801_training">f8e46b390fe0b210ccff40d530d1b2a3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training">f8e46b390fe0b210ccff40d530d1b2a3</sys_scope>
+        <sys_update_name>sys_number_ff94fb7d0f24b210ccff40d530d1b263</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-13 17:50:40</sys_updated_on>
+    </sys_number>
+</record_update>

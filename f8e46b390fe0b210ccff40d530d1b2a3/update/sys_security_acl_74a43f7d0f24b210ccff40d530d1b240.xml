@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description/>
+        <local_or_existing>Existing</local_or_existing>
+        <name>x_1842801_training_delivery</name>
+        <operation display_value="write">write</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-13 17:50:44</sys_created_on>
+        <sys_id>74a43f7d0f24b210ccff40d530d1b240</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1842801_training_delivery</sys_name>
+        <sys_package display_value="Training" source="x_1842801_training">f8e46b390fe0b210ccff40d530d1b2a3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training">f8e46b390fe0b210ccff40d530d1b2a3</sys_scope>
+        <sys_update_name>sys_security_acl_74a43f7d0f24b210ccff40d530d1b240</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-13 17:50:44</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+</record_update>

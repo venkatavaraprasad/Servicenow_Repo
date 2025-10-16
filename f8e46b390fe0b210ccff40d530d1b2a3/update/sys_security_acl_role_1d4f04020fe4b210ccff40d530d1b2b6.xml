@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-13 19:47:06</sys_created_on>
+        <sys_id>1d4f04020fe4b210ccff40d530d1b2b6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1842801_training_student.x_1842801_training.training_manager</sys_name>
+        <sys_package display_value="Training" source="x_1842801_training">f8e46b390fe0b210ccff40d530d1b2a3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training">f8e46b390fe0b210ccff40d530d1b2a3</sys_scope>
+        <sys_security_acl display_value="x_1842801_training_student">1d4f04020fe4b210ccff40d530d1b2b3</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_1d4f04020fe4b210ccff40d530d1b2b6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-13 19:47:06</sys_updated_on>
+        <sys_user_role display_value="x_1842801_training.training_manager" name="x_1842801_training.training_manager">c9e46b390fe0b210ccff40d530d1b2f3</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
